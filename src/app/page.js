@@ -6,7 +6,7 @@ export default function Home() {
         <header className="bg-gray-900 text-white px-8 py-8 rounded-t-lg">
           <h1 className="text-3xl font-bold tracking-tight mb-1">Tyler Dobson</h1>
           <p className="text-gray-300 text-lg mb-4">
-            AI, Business Analytics &amp; Information Systems Student
+            Business Analytics &amp; Information Systems Student
           </p>
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-gray-300">
             <span>Tampa, FL</span>
@@ -45,8 +45,8 @@ export default function Home() {
               Summary
             </h2>
             <p className="text-gray-700 leading-relaxed">
-              Artificial Intelligence, Business Analytics &amp; Information
-              Systems student at the University of South Florida targeting
+              Business Analytics &amp; Information Systems student at the
+              University of South Florida targeting
               Summer 2026 internships across analytics, business intelligence,
               and AI-enabled automation. Built 12+ end-to-end portfolio projects
               spanning Python, SQL, Tableau, Streamlit, and reproducible ETL,
@@ -68,8 +68,7 @@ export default function Home() {
               <span className="text-sm text-gray-500">Expected May 2027</span>
             </div>
             <p className="text-gray-700">
-              B.S. in Artificial Intelligence, Business Analytics &amp;
-              Information Systems — Tampa, FL
+              B.S. in Business Analytics &amp; Information Systems — Tampa, FL
             </p>
             <p className="text-sm text-gray-600 mt-1">
               Relevant Coursework: Business Analytics, Information Systems, Data
@@ -274,6 +273,31 @@ export default function Home() {
             <h2 className="text-xl font-semibold text-gray-900 uppercase tracking-wide border-b border-gray-200 pb-2 mb-3">
               Leadership
             </h2>
+
+            <div className="mb-4">
+              <div className="flex justify-between flex-wrap">
+                <h3 className="font-semibold text-gray-900">
+                  Global Career Accelerator Student
+                </h3>
+                <span className="text-sm text-gray-500">May 2026 – Present</span>
+              </div>
+              <p className="text-sm text-gray-600 mb-1">
+                The Global Career Accelerator · Tampa, FL (Remote) · Part-Time
+              </p>
+              <ul className="list-disc list-inside text-gray-700 space-y-1">
+                <li>
+                  Selected for a USF/Podium credit-bearing externship; building
+                  production-style SQL and Python (pandas, NumPy) skills through
+                  industry-partner projects with Intel and The Recording Academy.
+                </li>
+                <li>
+                  Collaborate with a global student cohort under
+                  industry-practitioner mentorship to deliver client analyses on
+                  Grammy.com content and audience strategy.
+                </li>
+              </ul>
+            </div>
+
             <ul className="list-disc list-inside text-gray-700 space-y-1">
               <li>
                 Social Resources Chair, Alpha Epsilon Pi Fraternity (Psi Phi) —
