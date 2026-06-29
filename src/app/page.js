@@ -46,13 +46,12 @@ export default function Home() {
             </h2>
             <p className="text-gray-700 leading-relaxed">
               Business Analytics &amp; Information Systems student at the
-              University of South Florida targeting
-              Summer 2026 internships across analytics, business intelligence,
-              and AI-enabled automation. Built 12+ end-to-end portfolio projects
-              spanning Python, SQL, Tableau, Streamlit, and reproducible ETL,
-              including a $2.30M sales forecasting analysis and a 1,631-listing
-              market intelligence dashboard with a SQLite-backed Streamlit
-              interface.
+              University of South Florida targeting Summer 2026 internships
+              across analytics, business intelligence, and AI-enabled
+              automation. Built 12+ end-to-end portfolio projects spanning
+              Python, SQL, Tableau, Streamlit, and reproducible ETL, including a
+              $2.30M sales forecasting analysis and a 1,631-listing market
+              intelligence dashboard with a SQLite-backed Streamlit interface.
             </p>
           </section>
 
@@ -86,6 +85,34 @@ export default function Home() {
             <div className="mb-4">
               <div className="flex justify-between flex-wrap">
                 <h3 className="font-semibold text-gray-900">
+                  AI Model Evaluation Contractor — Handshake AI Fellowship
+                </h3>
+                <span className="text-sm text-gray-500">Apr 2026 – Present</span>
+              </div>
+              <p className="text-sm text-gray-600 mb-1">
+                Handshake · Tampa, FL (Remote) · Part-Time
+              </p>
+              <ul className="list-disc list-inside text-gray-700 space-y-1">
+                <li>
+                  Evaluate AI-generated text, code, and multimodal outputs
+                  against project-specific rubrics for accuracy, reasoning
+                  quality, and instruction-following.
+                </li>
+                <li>
+                  Provide written response-level feedback supporting LLM training
+                  and evaluation workflows under strict confidentiality.
+                </li>
+                <li>
+                  Surface inconsistencies in model behavior across diverse
+                  prompts and benchmark-style task types using independent
+                  judgment.
+                </li>
+              </ul>
+            </div>
+
+            <div className="mb-4">
+              <div className="flex justify-between flex-wrap">
+                <h3 className="font-semibold text-gray-900">
                   Bar Back — Oak View Group
                 </h3>
                 <span className="text-sm text-gray-500">Jan 2026 – Present</span>
@@ -93,16 +120,12 @@ export default function Home() {
               <p className="text-sm text-gray-600 mb-1">Tampa, FL · Part-Time</p>
               <ul className="list-disc list-inside text-gray-700 space-y-1">
                 <li>
-                  Support inventory and beverage operations during large-scale
-                  events with 15,000–20,000+ attendees.
+                  Manage inventory flow and restocking across multiple service
+                  areas during arena events serving 15,000–20,000+ attendees.
                 </li>
                 <li>
-                  Organize, track, and restock tens of thousands of products
-                  across multiple service areas.
-                </li>
-                <li>
-                  Maintain efficient service flow under time-sensitive event
-                  conditions through coordination and operational support.
+                  Coordinate product movement under time-sensitive conditions to
+                  keep service throughput high during peak-volume periods.
                 </li>
               </ul>
             </div>
@@ -119,16 +142,13 @@ export default function Home() {
               </p>
               <ul className="list-disc list-inside text-gray-700 space-y-1">
                 <li>
-                  Deliver beverage service during events approaching 20,000
-                  attendees while maintaining speed, accuracy, and consistency.
+                  Process 200+ transactions per shift across Clover, Toast, and
+                  Micros POS systems at events approaching 20,000 attendees.
                 </li>
                 <li>
-                  Process 200+ transactions per shift across multiple POS
-                  systems including Clover, Toast, and Micros.
-                </li>
-                <li>
-                  Support event operations through efficient execution and team
-                  coordination during peak-volume periods.
+                  Maintain speed, accuracy, and guest experience while
+                  coordinating service teams under sustained high-volume
+                  conditions.
                 </li>
               </ul>
             </div>
@@ -150,8 +170,8 @@ export default function Home() {
                 </h3>
                 <p className="text-gray-700">
                   Engineered modular KPI, forecasting, scenario-analysis, and
-                  recommendation engines over a 1,728-record dataset, with pytest
-                  coverage across analysis modules for reproducibility.
+                  recommendation engines against a 1,728-record dataset under
+                  pytest coverage for reproducibility.
                 </p>
               </div>
 
@@ -163,10 +183,9 @@ export default function Home() {
                   </span>
                 </h3>
                 <p className="text-gray-700">
-                  Analyzed 1,631 listings to surface pricing, occupancy, and
-                  revenue patterns ($179.46 avg nightly rate, ~$37.66M revenue
-                  proxy) in an interactive Streamlit dashboard backed by a SQLite
-                  warehouse.
+                  Analyzed 1,631 listings ($179.46 avg nightly rate, ~$37.66M
+                  revenue proxy, 58.98% licensed) via a Streamlit dashboard
+                  backed by a SQLite warehouse with reusable views.
                 </p>
               </div>
 
@@ -178,9 +197,9 @@ export default function Home() {
                   </span>
                 </h3>
                 <p className="text-gray-700">
-                  Analyzed $2.30M in sales (+13.6% YoY) across regions and
-                  segments at a 12.4% margin, with a forecast projecting ~$415K
-                  in profit to support business planning.
+                  Analyzed $2.30M in sales (+13.6% YoY) at 12.4% margin; built
+                  dashboards isolating discount impact and forecasted ~$415K in
+                  projected profit.
                 </p>
               </div>
 
@@ -194,20 +213,7 @@ export default function Home() {
                 <p className="text-gray-700">
                   Built an end-to-end pipeline ingesting SEC EDGAR filings into
                   structured balance sheet, income statement, and cash flow
-                  tables with reproducible, documented transformations.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-gray-900">
-                  Spotify Analytics{" "}
-                  <span className="font-normal text-sm text-gray-500">
-                    Python, Spotipy, SQLite, Streamlit, Plotly
-                  </span>
-                </h3>
-                <p className="text-gray-700">
-                  Built audio-feature, popularity, and listening-trend analyses
-                  with a Streamlit visualization layer and SQLite persistence.
+                  tables with reproducible transformations.
                 </p>
               </div>
             </div>
@@ -216,7 +222,7 @@ export default function Home() {
           {/* Skills */}
           <section className="border-t border-gray-200 pt-6 mt-6">
             <h2 className="text-xl font-semibold text-gray-900 uppercase tracking-wide border-b border-gray-200 pb-2 mb-3">
-              Technical Skills
+              Tools &amp; Skills
             </h2>
             <ul className="text-gray-700 space-y-1">
               <li>
@@ -224,25 +230,14 @@ export default function Home() {
                 R, JavaScript, HTML/CSS, Java
               </li>
               <li>
-                <span className="font-semibold">Data &amp; Analytics:</span>{" "}
-                pandas, ETL pipelines, data cleaning, KPI design, exploratory
-                data analysis
+                <span className="font-semibold">Data &amp; BI:</span> pandas,
+                NumPy, ETL, Tableau, Power BI, Streamlit, Plotly, Excel, SQLite
+                (joins, aggregations, reusable views)
               </li>
               <li>
-                <span className="font-semibold">BI &amp; Visualization:</span>{" "}
-                Tableau, Power BI, Streamlit, Plotly, Excel
-              </li>
-              <li>
-                <span className="font-semibold">Databases:</span> SQLite,
-                warehouse-style schemas, joins, aggregations, reusable views
-              </li>
-              <li>
-                <span className="font-semibold">AI &amp; Automation:</span>{" "}
-                Claude Code, Codex, Cursor, prompt engineering, n8n, Zapier
-              </li>
-              <li>
-                <span className="font-semibold">Tools:</span> Git, GitHub, VS
-                Code, PowerShell, pytest, Markdown
+                <span className="font-semibold">AI &amp; Workflow:</span> Claude
+                Code, Codex, Cursor, LLM evaluation, prompt engineering,
+                Git/GitHub, pytest, VS Code, PowerShell
               </li>
             </ul>
           </section>
@@ -255,15 +250,15 @@ export default function Home() {
             <ul className="list-disc list-inside text-gray-700 space-y-1">
               <li>
                 Programming with Python Professional Certificate — OpenEDG Python
-                Institute (May 2026)
+                Institute · May 2026
               </li>
               <li>
-                Career Essentials in Data Analysis — Microsoft &amp; LinkedIn
-                (Apr 2026)
+                Career Essentials in Data Analysis — Microsoft &amp; LinkedIn ·
+                Apr 2026
               </li>
               <li>
-                Career Essentials in GitHub Professional Certificate — GitHub
-                (Apr 2026)
+                Career Essentials in GitHub Professional Certificate — GitHub ·
+                Apr 2026
               </li>
             </ul>
           </section>
@@ -298,17 +293,22 @@ export default function Home() {
               </ul>
             </div>
 
-            <ul className="list-disc list-inside text-gray-700 space-y-1">
+            <ul className="list-disc list-inside text-gray-700 space-y-2">
               <li>
-                Social Resources Chair, Alpha Epsilon Pi Fraternity (Psi Phi) —
-                Nov 2025 – Present
+                Social Resources Chair, Alpha Epsilon Pi (Psi Phi), Nov 2025 –
+                Present — Coordinate event logistics, vendor communication, and
+                executive board updates under budget and compliance constraints.
               </li>
               <li>
-                National Society of Leadership and Success (NSLS) — Sep 2024 –
-                Present
+                Leadership Development Scholar, National Society of Leadership and
+                Success, Sep 2024 – Present — Completed programming in
+                communication, accountability, team development, and public
+                speaking.
               </li>
               <li>
-                Future Business Leaders of America, USF Chapter — Member
+                Member, Future Business Leaders of America, USF Chapter — Chapter
+                programming across business analytics, finance, and information
+                systems professional development.
               </li>
             </ul>
           </section>
