@@ -39,5 +39,3 @@ A single-page resume web app built with **Next.js (App Router)** and styled with
 - Layout is optimized for a standard desktop viewport.
 - Content is static (no data fetching or components yet — that comes in later modules).
 
-## Author
-Tyler Dobson
